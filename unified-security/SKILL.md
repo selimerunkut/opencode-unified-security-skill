@@ -154,7 +154,7 @@ Save into the folder/project where this skill was executed as a markdown file wi
 ## Security Audit Report
 **Target:** <files/component>
 **Date:** <today>
-**Auditor:** OpenCode Security Skill (security-audit)
+**Auditor:** <ask the user for a name> OR skip and use "Automated Security Skill"
 
 ### Executive Summary
 <2-3 sentences: overall risk posture, most critical issues>

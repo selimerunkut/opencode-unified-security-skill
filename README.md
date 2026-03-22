@@ -32,6 +32,19 @@ Use explicit prompts to activate the skill:
 
 ## Installation
 
+### OpenClaw
+Workspace-local (recommended for a single project/agent):
+```bash
+mkdir -p ./skills
+cp -R ./unified-security ./skills/
+```
+
+Global (available to all OpenClaw workspaces):
+```bash
+mkdir -p ~/.openclaw/skills
+cp -R ./unified-security ~/.openclaw/skills/
+```
+
 ### OpenCode
 Project-local:
 ```bash
