@@ -23,6 +23,15 @@ It works both:
 - **During coding** (secure-by-default patterns)
 - **During audits** (structured scan + report format)
 
+## Security Helpers
+
+For hidden-code and camouflage checks, run:
+```bash
+./scripts/hidden-code-scan.sh
+```
+
+The skill treats formatter-based inspection as a secondary helper when a file looks suspicious.
+
 ## How to Use (Prompt Examples)
 
 Use explicit prompts to activate the skill:
@@ -87,6 +96,7 @@ cp -R ./unified-security ~/.codex/skills/
 ## Files
 
 - `unified-security/SKILL.md` — the skill content
+- `scripts/hidden-code-scan.sh` — deterministic hidden-code scan helper
 - `LICENSE` — CC-BY-SA-4.0
 - `NOTICE.md` — attribution
 - `THIRD_PARTY_LICENSES.md` — upstream license texts
